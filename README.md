@@ -1,6 +1,6 @@
 # Hello, I'm Dishant 👋
 
-I'm a data engineer with over 2 years of experience building data applications. In addition to my technical work, I'm passionate about playing cricket and sometime I enjoy a good cup of coffee.
+I'm a data engineer expertising in building data applications. In addition to my technical work, I'm passionate about playing cricket and sometime I enjoy a good cup of coffee.
 
 ## 🧑‍💻 Technical Skills
 - **Data Engineering**: Experienced in building data pipelines, ETL processes, and data warehousing solutions.
